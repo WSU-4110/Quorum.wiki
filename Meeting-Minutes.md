@@ -1,6 +1,6 @@
 ## Meeting Minutes for 10/1
 
-Group Members Present: Kareem, Khalid, Wameed, Francis
+Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
 
 * Need to make data tables and determine structure
 
