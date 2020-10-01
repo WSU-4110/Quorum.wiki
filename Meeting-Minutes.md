@@ -1,5 +1,7 @@
 ## Meeting Minutes for 10/1
 
+Group Members Present: Kareem, Khalid, Wameed, Francis
+
 * Need to make data tables and determine structure
 
 * Need to make a custom Login page for Quorum - Usernames, emails, and passwords
