@@ -11,3 +11,5 @@ Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
 * Focus on changing page layout so it closely resembles the mockup
 
 * Started work on setting up the tables for the database
+
+* Completed initial design for the database
