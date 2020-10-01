@@ -1,4 +1,4 @@
-# Meeting Minutes for 10/1
+## Meeting Minutes for 10/1
 
 * Need to make data tables and determine structure
 
