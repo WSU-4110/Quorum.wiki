@@ -1,3 +1,12 @@
+## Meeting Minutes for 10/8
+
+Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
+
+* Forum creation page needs to be created
+
+* Sidebar needs to be moved to the top or potentially removed entirely
+
+
 ## Meeting Minutes for 10/1
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
