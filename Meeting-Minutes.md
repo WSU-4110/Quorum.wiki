@@ -86,6 +86,14 @@ Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
 
 > * Came up with functional features for the project
 
+### Sprint 2 planning
+
+* Need to implement the forum features (quorums, posts, replies)
+
+* Implementing markdown in posts (not a priority, could push to sprint 3)
+
+* User avatars
+
 ## Meeting Minutes for 10/8
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
