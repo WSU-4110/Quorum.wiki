@@ -94,6 +94,20 @@ Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
 
 * User avatars
 
+### Tasks
+
+* Implementing Quorum (SQL queries to fetch quorum's children)
+
+* Quorum description, sections, threads, replies
+
+* "Most recent threads"
+
+* Ratings for posts/replies
+
+* Avatar picture next to username
+
+* Embedding photos in posts
+
 ## Meeting Minutes for 10/8
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
