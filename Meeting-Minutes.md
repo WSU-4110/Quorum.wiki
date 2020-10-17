@@ -110,7 +110,9 @@ Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
 
 * Create a new page and link dynamically for each quorum - requires more research, perhaps 10 hours - Wameed
 
-* Creating profile pages
+* Creating profile pages - Francis
+
+* Email confirmation - Khalid
 
 ## Meeting Minutes for 10/8
 
