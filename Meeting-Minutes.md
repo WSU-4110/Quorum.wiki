@@ -96,19 +96,19 @@ Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
 
 ### Tasks
 
-* Implementing Quorum (SQL queries to fetch quorum's children) - 3 hours
+* Implementing Quorum (SQL queries to fetch quorum's children) - 3 hours - Francis
 
 > * Quorum description, sections, threads, replies
 
-* "Most recent threads" - 1 hour
+* "Most recent threads" - 1 hour - Kareem
 
-* Ratings for posts/replies - 1 hour
+* Ratings for posts/replies - 1 hour - Kareem
 
-* Uploading avatars and have them picture next to username - 8-12 hours
+* Uploading avatars and have them picture next to username - 8-12 hours - Khalid
 
-* Embedding photos in posts - 2 hours
+* Embedding photos in posts - 2 hours - Ahmed
 
-* Create a new page and link dynamically for each quorum - requires more research, perhaps 10 hours
+* Create a new page and link dynamically for each quorum - requires more research, perhaps 10 hours - Wameed
 
 ## Meeting Minutes for 10/8
 
