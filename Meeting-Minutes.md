@@ -104,7 +104,7 @@ Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
 
 * Ratings for posts/replies - 1 hour
 
-* Avatar picture next to username - 8-12 hours
+* Uploading avatars and have them picture next to username - 8-12 hours
 
 * Embedding photos in posts - 2 hours
 
