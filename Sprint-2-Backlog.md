@@ -9,3 +9,5 @@
 * Implementing markdown in posts (not a priority, could push to sprint 3)
 
 * User avatars
+
+* SQL implementation
