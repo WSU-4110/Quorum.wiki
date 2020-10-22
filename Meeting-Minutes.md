@@ -14,6 +14,8 @@ Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
 
 * Francis will work on profile pages and edit profile page
 
+* Embedding images into forums
+
 ## Meeting Minutes for 10/17
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
