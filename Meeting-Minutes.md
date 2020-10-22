@@ -6,6 +6,14 @@ Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
 
 * Url needs to be stored in the tables
 
+* Khalid will make the second index for the forum model
+
+* Wameed will refine the layout further
+
+* Kareem will work on forumData.cs class and make further queries
+
+* Francis will work on profile pages and edit profile page
+
 ## Meeting Minutes for 10/17
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
