@@ -1,3 +1,11 @@
+## Meeting Minutes for 10/22
+
+Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
+
+* Set up fail conditions for routing (i.e. page not found)
+
+* Url needs to be stored in the tables
+
 ## Meeting Minutes for 10/17
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
