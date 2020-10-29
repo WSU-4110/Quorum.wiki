@@ -1,3 +1,19 @@
+## Meeting Minutes for 10/29
+
+Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
+
+* Reviewed all tasks assigned for sprint 2
+
+* Made a game plan to complete most of sprint 2 tasks between Friday and Sunday 10/30 to 11/1
+
+* Planned another meeting for either Saturday or Sunday to touch base and discuss any problems discussed
+
+* Discussed final touches for assignment 4
+
+* Discussed beginnings of assignment 5
+
+* Khalid completed a task with the forum database
+
 ## Meeting Minutes for 10/22
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
