@@ -11,3 +11,7 @@
 * User avatars
 
 * SQL implementation
+
+* Profile page layout and implementation
+
+* Forum creation user id and parent forums
