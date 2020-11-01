@@ -1,3 +1,17 @@
+## Meeting Minutes for 11/1
+
+Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
+
+* Ahmed has done research on the embedded files for his part of the sprint and he also was able to set up with the VM
+
+* Francis has done research on fetching user IDs for forum creation
+
+* Kareem has written a bunch of SQL commands and is still trying to get rid of errors and issues with implementing them in the class
+
+* Khalid has finished the email confirmation and reset password set
+
+* Wameed has finished the responsive two column layout.
+
 ## Meeting Minutes for 10/29
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
