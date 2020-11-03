@@ -1,3 +1,17 @@
+## Meeting Minutes for 11/3
+
+Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
+
+* Khalid is working on uploading avatar for the profile page
+
+* Francis finished current user, working on data access for Quorum pages
+
+* Kareem is still troubleshooting SQL functions, forumData.cs is done
+
+* Wameed is working with francis to connect the DB to the fourm and threads page and how to separate the posts into pages
+
+* Ahmed working on like embedding images and maybe other files into forum posts
+
 ## Meeting Minutes for 11/1
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
