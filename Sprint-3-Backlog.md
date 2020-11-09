@@ -1,4 +1,4 @@
-## Open Issues
+### Open Issues
 * Recent Activity updated live
 
 ### Ahmed
