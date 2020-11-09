@@ -18,6 +18,7 @@
 * Default icon was implemented
 * Implemented page routing
 * Forum integration, page links to parent ID
+* Quorum routing was fixed
 
 ### Francis
 * UserID for forum creation
