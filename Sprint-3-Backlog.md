@@ -1,5 +1,5 @@
-* Finishing threads
-* Recent Activity
+
+* Recent Activity updated live
 
 ### Ahmed
 * Multi-media posts
@@ -7,6 +7,7 @@
 
 ### Francis
 * Implement replies (Backend)
+* Finishing threads
 
 ### Kareem
 * Search bar implementing (need to implement user search SQL)
