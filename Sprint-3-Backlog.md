@@ -1,5 +1,6 @@
 * Finishing threads
-* Implement replies
+* Implement replies (Frontend)
+* Implement replies (Backend)
 * Private Messaging
 * Additional SQL commands to support
 * Recent Activity
