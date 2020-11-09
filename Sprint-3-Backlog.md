@@ -5,4 +5,5 @@
 * Multi-media posts
 * Recent Activity
 * Search bar implementing (need to implement user search SQL)
+* Search bar results page
 * Filling out Profile Pages
