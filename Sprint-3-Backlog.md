@@ -15,7 +15,9 @@
 * Filling out Profile Pages
 
 ### Khalid
-* Implement moderation and moderation permissions
+* Implement moderation and moderation permissions\
+* Implementing maximum sub-categories (4)
+* Breadcrumbs
 * Make it special~
 
 ### Wameed
