@@ -1,5 +1,4 @@
 * Finishing threads
-* Additional SQL commands to support
 * Recent Activity
 
 ### Ahmed
