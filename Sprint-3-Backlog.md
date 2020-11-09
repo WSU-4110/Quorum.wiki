@@ -1,4 +1,4 @@
-* Implement threads
+* Finishing threads
 * Implement replies
 * Private Messaging
 * Additional SQL commands to support
