@@ -1,3 +1,19 @@
+## Meeting Minutes for 11/12
+
+Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
+
+Stories
+
+Uploading an image - Ahmed
+
+Navigating the site - Khalid
+
+Registering a user - Wameed
+
+Creating a sub-quorum - Francis
+
+Signing in - Kareem
+
 ## Meeting Minutes for 11/3
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
