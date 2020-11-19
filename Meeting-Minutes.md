@@ -1,5 +1,9 @@
 ## Meeting Minutes for 11/19
 
+Need to set priority on threads
+
+Progress
+
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
 
 Did research for private messaging - Ahmed
