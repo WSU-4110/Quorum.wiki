@@ -2,9 +2,15 @@
 * Profile Page
   - Layout
   - Backend
+  - Status updates
+  - forums followed
+  - users followed
+  - private/public
 * Threads
   - Layout
   - Backend
+    * write data to database
+    * private/public
 * Replies
   - Layout 
     * Drop down on threads page
@@ -20,3 +26,5 @@
   - results page
 * Private messaging
 * Recent Activity
+* User feed
+* Quote Posts
