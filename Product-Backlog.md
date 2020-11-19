@@ -15,3 +15,8 @@
   - Site wide moderation
   - forum moderation
   - thread moderation
+* Search bar
+  - Backend implementation
+  - results page
+* Private messaging
+* Recent Activity
