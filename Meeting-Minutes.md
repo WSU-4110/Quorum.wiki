@@ -1,3 +1,17 @@
+## Meeting Minutes for 11/19
+
+Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
+
+Did research for private messaging - Ahmed
+
+Breadcrumbs, User Profile Picture upload, user bios - Khalid
+
+Made an unconnected form for creating threads - Wameed
+
+Dealing with errors when trying to update to latest branch - Francis
+
+Dealing with errors when trying to update to latest branch - Kareem
+
 ## Meeting Minutes for 11/12
 
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
