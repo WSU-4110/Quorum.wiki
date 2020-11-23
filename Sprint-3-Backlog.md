@@ -21,7 +21,8 @@
 * Profile page with croppie modifying source code for input files 
 * Sub-quorums cannot have "/"
 * Sub-quorums cannot have the same name as parent quorum (custom validator)
-* + Show views & last activity (need to convert from UTC time to user local time zone)
+* Show views & last activity (need to convert from UTC time to user local time zone)
+* + Show last activity on threads
 * + Need to rate posts
 * + Follow / unfollow users
 * + Modify profile page layout (visitors will have different page)
