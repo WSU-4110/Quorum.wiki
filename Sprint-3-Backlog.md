@@ -22,6 +22,7 @@
 * Sub-quorums cannot have "/"
 * Sub-quorums cannot have the same name as parent quorum (custom validator)
 * Show views & last activity (need to convert from UTC time to user local time zone)
+* Delete comment and create comment validation
 * + Show last activity on threads
 * + Need to rate posts
 * + Follow / unfollow users
