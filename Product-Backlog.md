@@ -6,11 +6,14 @@
   - forums followed
   - users followed
   - private/public
+* Forums
+  - Can't have sub-forums with same name
 * Threads
   - Layout
   - Backend
     * write data to database
     * private/public
+  - Can't have thread with same name in same forum
 * Replies
   - Layout 
     * Drop down on threads page
