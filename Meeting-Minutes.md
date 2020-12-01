@@ -1,4 +1,20 @@
+## Meeting Minutes for 11/12
+
+Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
+
 ## Meeting Minutes for 11/19
+
+IMPORTANT REMAINING FEATURES TO IMPLEMENT
+
+* Moderation
+
+* Search Bar
+
+* Profile Page
+
+* Home Page (Last View Threads)
+
+* Possibly Pagination
 
 Need to set priority on threads
 
