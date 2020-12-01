@@ -15,7 +15,6 @@
 * Filling out Profile Pages
 
 ### Khalid
-* Implement moderation and moderation permissions\
 * Implementing maximum sub-categories (4)
 * Breadcrumbs
 * Profile page with croppie modifying source code for input files 
@@ -24,6 +23,7 @@
 * Show views & last activity (need to convert from UTC time to user local time zone)
 * Delete comment and create comment validation
 * Show last activity on threads
+* + Implement moderation and moderation permissions\
 * + Need to rate posts
 * + Follow / unfollow users
 * + Modify profile page layout (visitors will have different page)
