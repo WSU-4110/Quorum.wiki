@@ -1,8 +1,5 @@
-## Meeting Minutes for 11/12
-
+## Meeting Minutes for 12/01
 Group Members Present: Kareem, Khalid, Wameed, Francis, Ahmed
-
-## Meeting Minutes for 11/19
 
 IMPORTANT REMAINING FEATURES TO IMPLEMENT
 
