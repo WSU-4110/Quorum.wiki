@@ -8,6 +8,7 @@
 ### Francis
 * Implement replies (Backend)
 * Finishing threads
+* Replies to threads pagination
 
 ### Kareem
 * Search bar implementing (need to implement user search SQL)
