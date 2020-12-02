@@ -24,6 +24,7 @@
 * Show views & last activity (need to convert from UTC time to user local time zone)
 * Delete comment and create comment validation
 * Show last activity on threads
+* + Markdown in posts
 * + Implement moderation and moderation permissions\
 * + Need to rate posts
 * + Follow / unfollow users
