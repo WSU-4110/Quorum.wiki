@@ -25,6 +25,8 @@
 * Delete comment and create comment validation
 * Show last activity on threads
 * Markdown in posts with XSS sanitization 
+* Pagination works with correct time ago and sql command only selects 10 at a time
+* Login redirects you to the page that you were on
 * + Implement moderation and moderation permissions\
 * + Need to rate posts
 * + Follow / unfollow users
