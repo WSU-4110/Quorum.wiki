@@ -8,6 +8,7 @@
 ### Francis
 * Implement replies (Backend)
 * Finishing threads
+* threads in forums pagination
 * Replies to threads pagination
 
 ### Kareem
