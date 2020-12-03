@@ -4,3 +4,4 @@
 * Profile pictures aren't loading correctly for replies after pagination update
 * Delete reply isn't functioning correctly after pagination update
 * time ago on replies isn't functioning correctly after pagination update
+* Minor bug with routing for forum creation on home page
