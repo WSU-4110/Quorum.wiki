@@ -26,7 +26,7 @@
 * Show last activity on threads
 * Markdown in posts with XSS sanitization 
 * Pagination works with correct time ago and sql command only selects 10 at a time
-* Login redirects you to the page that you were on
+* Login redirects you to the page that you were on instead of home page
 * + Implement moderation and moderation permissions\
 * + Need to rate posts
 * + Follow / unfollow users
