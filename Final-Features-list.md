@@ -62,8 +62,6 @@
 
 * * Ability to change password
 
-* * Ability to set up 2FA
-
 * Search Page
 
 * * Search bar in banner
