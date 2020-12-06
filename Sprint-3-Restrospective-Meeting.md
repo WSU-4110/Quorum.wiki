@@ -6,7 +6,9 @@
 * Recent Activity on home page 
 
 ### Ahmed
-* Did some work on messaging
+* Researched direct messaging
+* Researched group chats
+* Helped with wiki contribution
 
 ### Khalid
 * Implementing maximum sub-categories (4)
