@@ -54,6 +54,12 @@
 
 * * Pagination
 
+* * Remove own replies
+
+* * Markdown
+
+* * Embed media
+
 * Profile Page
 
 * * Ability to set phone number
