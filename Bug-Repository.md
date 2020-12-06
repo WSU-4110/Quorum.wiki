@@ -11,3 +11,5 @@
 
 * Minor bug with routing for forum creation on home page
 
+* Profile pictures were rendering the incorrect picture when an update happened like delete or comment added (12/1/2020)
+>  * With unit testing, found I needed to refresh the content on parameter async too. 
