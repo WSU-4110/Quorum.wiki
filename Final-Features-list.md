@@ -62,6 +62,8 @@
 
 * * Ability to change password
 
+* * Ability to change profile picture
+
 * Search Page
 
 * * Search bar in banner
