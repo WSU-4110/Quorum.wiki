@@ -48,7 +48,11 @@
 
 * * Username of reply
 
-* *
+* * Avatar reply preview
+
+* * Viewable profiles
+
+* * Pagination
 
 * Profile Page
 
