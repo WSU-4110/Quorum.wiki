@@ -2,6 +2,8 @@
 
 We were able to establish a basic home page and connection to the server providing the base for the rest of our project. The workflow was set up for future changes and the database was established. We are doing well and we should be on track for future development of this project. 
 
+Workload was not evenly split up between team members, hopefully that can be rectified in future sprints.
+
 ### Wameed
 * Came up with the original idea
 * Created a proof of concept layout
