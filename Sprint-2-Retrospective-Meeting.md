@@ -1,6 +1,6 @@
 ## Contributions done (retrospective look)
 
-
+We started a bit late and we did not get as much done in comparison to sprint 1. We did get routing and the user registration functionality implemented which was good however we will have a lot of ground to make up for the final sprint. We did lay the foundation for threads but we will need to pick up the pace to ensure that we can include as many features as possible for the final demo.
 
 ### Wameed
 * Implemented routing and the forum pages
