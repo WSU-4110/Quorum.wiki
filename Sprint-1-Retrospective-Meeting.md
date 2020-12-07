@@ -1,4 +1,7 @@
 ## Contributions done (retrospective look)
+
+We were able to establish a basic home page and connection to the server providing the base for the rest of our project. The workflow was set up for future changes and the database was established. We are doing well and we should be on track for future development of this project. 
+
 ### Wameed
 * Came up with the original idea
 * Created a proof of concept layout
